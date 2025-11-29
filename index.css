@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #222;
+    background: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 40px;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 450px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.hero-content span {
+    color: #ff6600;
+}
+
+.hero-form input,
+.hero-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.hero-form button {
+    background: #ff6600;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-image img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+/* TREATMENTS */
+.treatments {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.treatments-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    width: 250px;
+    padding: 20px;
+}
+
+/* TRANSFORM */
+.transform {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.before-after {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.before-after img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+/* WHY US */
+.why {
+    display: flex;
+    padding: 60px 40px;
+    gap: 40px;
+}
+
+.why-content li {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.testimonial-card {
+    background: #fafafa;
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SAFETY */
+.safety {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.safety-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.s-card {
+    width: 280px;
+}
+
+.s-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        padding: 20px;
+        border: 1px solid #ddd;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero,
+    .why {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .treatments-grid,
+    .before-after,
+    .safety-grid {
+        flex-direction: column;
+    }
+}
